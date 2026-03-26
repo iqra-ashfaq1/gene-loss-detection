@@ -1,0 +1,4 @@
+Gene,Status,Identity,Coverage,Bitscore,ConfidenceScore
+geneA_ref,Present,100.0,1.0,89.7,1.0
+geneB_ref,Present,100.0,1.0,83.8,1.0
+geneC_ref,Possibly Lost,0.0,0.0,0.0,0.0

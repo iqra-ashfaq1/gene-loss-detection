@@ -1,0 +1,7 @@
+gene,subject,pident,align_len,q_len,s_len,evalue,bitscore,coverage
+geneA_ref,target_chr1,100.0,45,45,65,4.5e-24,89.7,1.0
+geneA_ref,target_chr1,100.0,35,45,65,4.18e-18,69.9,0.7777777777777778
+geneA_ref,target_chr1,100.0,34,45,65,1.65e-17,67.9,0.7555555555555555
+geneB_ref,target_chr2,100.0,42,42,63,2.5600000000000003e-22,83.8,1.0
+geneB_ref,target_chr2,100.0,35,42,63,3.86e-18,69.9,0.8333333333333334
+geneB_ref,target_chr2,100.0,28,42,63,5.8e-14,56.0,0.6666666666666666
